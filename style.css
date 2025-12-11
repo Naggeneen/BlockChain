@@ -1,0 +1,52 @@
+body {
+    background: #1a1b26;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+header {
+    padding: 20px;
+}
+
+button {
+    background: #4CAF50;
+    padding: 10px 20px;
+    color: white;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.choices {
+    margin-top: 40px;
+}
+
+.choice {
+    display: inline-block;
+    background: #333;
+    padding: 20px;
+    border-radius: 15px;
+    margin: 15px;
+    cursor: pointer;
+    font-size: 30px;
+    width: 120px;
+    transition: 0.3s;
+}
+
+.choice:hover {
+    background: #555;
+}
+
+.history-item {
+    margin: 10px auto;
+    width: 300px;
+    background: #222;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.win { color: lightgreen; }
+.lose { color: red; }
+.draw { color: yellow; }
